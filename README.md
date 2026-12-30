@@ -1,6 +1,6 @@
 # Open Transport
 
-Application web pour covoiturage v5.
+Application web pour covoiturage v4.
 
 ## Getting Started
 
